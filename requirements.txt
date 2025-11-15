@@ -4,17 +4,15 @@ uvicorn[standard]==0.32.0
 pydantic==2.9.2
 
 # ML/AI dependencies
-torch>=2.0.0
 transformers>=4.40.0
 accelerate>=0.30.0
 
 # Audio processing
 soundfile>=0.12.1
-libsndfile1  # System dependency (handled in Dockerfile)
 
 # Utilities
-numpy>=1.24.0
-requests>=2.31.0
+numpy
+requests
 
 # Optional: for better performance
 # torch-audio  # Included with torch
